@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 100 100" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Logo Consultoria MEI</title>
+  <rect width="100" height="100" rx="16" fill="#1e88e5"/>
+  <g fill="#fff" transform="translate(12,16)">
+    <path d="M10 8h14v4H10zM10 20h22v4H10zM10 32h18v4H10z" />
+    <circle cx="46" cy="14" r="6" />
+  </g>
+</svg>
